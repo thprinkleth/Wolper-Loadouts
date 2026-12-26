@@ -13,5 +13,6 @@ part of this one. Without it Loadouts works as usual, but has no **Import**.
 
 ## License
 
-The code is published to be read. [`LICENSE`](LICENSE) does not allow using,
-changing or redistributing it without the author's permission.
+Pull requests are welcome: [`LICENSE`](LICENSE) lets you fork, change, build and
+test the code to contribute, without asking first. Any other use, including
+releasing your own version, needs the author's permission.
